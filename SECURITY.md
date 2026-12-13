@@ -2,13 +2,15 @@
 
 ## Supported Versions
 
-We only provide security updates for the latest version of this project. 
+We only provide security updates for the latest version of this project.
 
 If you are using an older version, please upgrade to the latest release to receive security fixes.
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability, please report it by creating a GitHub issue in this repository.
+Please do not report security vulnerabilities through public GitHub issues.
+
+Use GitHub's private vulnerability reporting instead: go to the **Security** tab of this repository and click **Report a vulnerability**, or use this link: [Report a vulnerability](../../security/advisories/new).
 
 Please include the following information:
 
