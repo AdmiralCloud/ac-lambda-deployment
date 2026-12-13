@@ -1,3 +1,12 @@
+## [0.0.20](ac-lambda-deployment/compare/v0.0.19..v0.0.20) (2026-12-13 15:23:02)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [1a55240ea66800b4d089edd987830a82de0ff749](ac-lambda-deployment/commit/1a55240ea66800b4d089edd987830a82de0ff749)    
+Updated packages  
+Related issues:
 ## [0.0.19](ac-lambda-deployment/compare/v0.0.18..v0.0.19) (2026-11-08 16:55:22)
 
 
