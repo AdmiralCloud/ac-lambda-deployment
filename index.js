@@ -4,7 +4,7 @@ const { LambdaClient, UpdateFunctionCodeCommand, CreateFunctionCommand, GetFunct
 const { fromIni } = require('@aws-sdk/credential-provider-ini')
 const fs = require('fs')
 const path = require('path')
-const archiver = require('archiver')
+const { ZipArchive } = require('archiver')
 const { execSync } = require('child_process')
 const os = require('os')
 
@@ -47,7 +47,7 @@ class LambdaDeployer {
     createZip(sourceDir, outputPath, includes = ['lambda.js']) {
         return new Promise((resolve, reject) => {
             const output = fs.createWriteStream(outputPath)
-            const archive = archiver('zip', { zlib: { level: 9 } })
+            const archive = new ZipArchive({ zlib: { level: 9 } })
             let tmpDir = null
 
             output.on('close', () => {
